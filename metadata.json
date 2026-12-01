@@ -1,0 +1,6 @@
+{
+  "name": "DeX Sales — Enterprise Lead-to-Cash Platform",
+  "description": "Enterprise autonomous Lead-to-Cash platform by Colakin unifying deterministic lead capture, BANT qualification, CPQ quoting, gapless invoicing, and earned revenue settlement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
